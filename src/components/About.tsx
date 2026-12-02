@@ -28,9 +28,9 @@ export default function About() {
               <a href="https://casa.fm/events/eventPage/knossos-presents-xxx-at-the-scotch-of-st-james" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">
                 26 November: Knossos Presents: EXODOS at Scotch of St James, London
               </a>
-              <span>
+              <a href="https://events.humanitix.com/live-comedy-and-music" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">
                 19 December: Live Music &amp; Comedy with Ahmed Alsibai at Etcetera Theatre, London
-              </span>
+              </a>
               <a href="https://aftontickets.com/event/buyticket/57jml1o89v/new-years-eve-eve-party-w-something-blue-impressions-jessica-woodlee" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">
                 30 December: Something Blue at Arlene&apos;s Grocery, New York
               </a>
@@ -67,9 +67,9 @@ export default function About() {
             <a href="https://casa.fm/events/eventPage/knossos-presents-xxx-at-the-scotch-of-st-james" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">
               26 November: Knossos Presents: EXODOS at Scotch of St James, London
             </a>
-            <span>
+            <a href="https://events.humanitix.com/live-comedy-and-music" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">
               19 December: Live Music &amp; Comedy with Ahmed Alsibai at Etcetera Theatre, London
-            </span>
+            </a>
             <a href="https://aftontickets.com/event/buyticket/57jml1o89v/new-years-eve-eve-party-w-something-blue-impressions-jessica-woodlee" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">
               30 December: Something Blue at Arlene&apos;s Grocery, New York
             </a>
